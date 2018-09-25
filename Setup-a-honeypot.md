@@ -3,6 +3,10 @@ What we will utilize:
 * The "UMD Network" Network Switch
 * The Proxmox Host VM
 
+How it is connected:
+* The "UMD Network" will provide the public IP address
+* The "Proxmox Host VM" has a network interface connected to the "UMD Network"
+
 Instructions (on the Proxmox Host VM):
 * `ip addr add <public ip> dev <UMD Network interface>` With the default configuration, the UMD Network Interface is **enp4s1**
 * 
