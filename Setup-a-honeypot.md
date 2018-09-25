@@ -1,5 +1,5 @@
 What we will utilize:
-* A public IP address (globally routable): **public ip**
+* A public IP address (globally routable)
 * The "UMD Network" Network Switch
 * The Proxmox Host VM
 
