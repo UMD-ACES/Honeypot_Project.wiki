@@ -23,6 +23,7 @@
 * * By changing the argument for cores, you can allocate more or less CPU units to a container
 * * By changing the argument for memory, you can allocate more or less RAM to a container
 * * You may **not** change the argument for swap
+* * _The arguments used are the bare minimum for honeypot use_
 * `pct start 101`
 * * Starts the container 101
 * `iptables -t nat -A PREROUTING -d <public ip> -j DNAT --to-destination <private ip>`
