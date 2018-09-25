@@ -18,12 +18,12 @@
 * `pveam download local ubuntu-16.04-standard_16.04-1_amd64.tar.gz` 
 * * Downloads the Ubuntu 16.04 container template image. You can use another OS if it is relevant to your question.
 * `pct create 101 /var/lib/vz/template/cache/ubuntu-16.04-standard_16.04-1_amd64.tar.gz --storage local-lvm --net0 name=eth0,ip=<private ip>/<netmask>,bridge=vmbr0,gw=<bridge ip address> --cores 1 --memory 4096 --swap 0` 
+* * _The arguments presented are the bare minimum for honeypot use_
 * * By default, the private network is 172.20.0.0/16
 * * By default, the "bridge ip address" is 172.20.0.1 which can be determined by executing `ifconfig vmbr0`
 * * By changing the argument for cores, you can allocate more or less CPU units to a container
 * * By changing the argument for memory, you can allocate more or less RAM to a container
 * * You may **not** change the argument for swap
-* * _The arguments used are the bare minimum for honeypot use_
 * `pct start 101`
 * * Starts the container 101
 * `iptables -t nat -A PREROUTING -d <public ip> -j DNAT --to-destination <private ip>`
