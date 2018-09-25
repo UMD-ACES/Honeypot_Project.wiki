@@ -8,6 +8,6 @@ Instructions (on the Proxmox Host VM):
 > 
 
 Testing:
-* Outside of the Proxmox VM, use > ping <public ip> to make sure it reaches the Proxmox Host VM.
+* Outside of the Proxmox VM, use "ping <public ip>" to make sure it reaches the Proxmox Host VM.
 
 
