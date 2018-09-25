@@ -4,7 +4,7 @@ What we will utilize:
 * The Proxmox Host VM
 
 Instructions (on the Proxmox Host VM):
-`ip addr add <public ip> dev <UMD Network interface>`
+* `ip addr add <public ip> dev <UMD Network interface>`
 
 
 Testing:
