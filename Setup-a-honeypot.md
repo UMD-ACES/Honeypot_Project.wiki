@@ -21,7 +21,7 @@
 * * By default, the "bridge ip address" is 172.20.0.1 which can be determined by executing `ifconfig vmbr0`
 * * By changing the argument for cores, you can allocate more or less CPU units to a container
 * * By changing the argument for memory, you can allocate more or less RAM to a container
-* * You may **not** change the argument for *swap* 
+* * You may **not** change the argument for swap 
 ## Testing:
 * Outside of the Proxmox VM, use `ping <public ip>` to make sure it reaches the Proxmox Host VM.
 * Use `ip addr` to look at the public ip addresses that are attached to the *UMD Network Interface*
