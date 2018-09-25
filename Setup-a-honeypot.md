@@ -1,5 +1,3 @@
-# Setting up a honeypot
-
 ## What we will utilize:
 * A public IP address (globally routable)
 * The "UMD Network" Network Switch
