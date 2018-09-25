@@ -8,11 +8,12 @@
 * The "Proxmox Host VM" has a network interface connected to the "UMD Network"
 
 ## Instructions (on the Proxmox Host VM):
-* `ip addr add <public ip> dev <UMD Network interface>` # By default, the UMD Network Interface is **enp4s1**
+* `ip addr add <public ip> dev <UMD Network interface>`
+* * By default, the UMD Network Interface is **enp4s1**
 * `pveam update` # Download all the container templates from promox
 * `pveam available` # Shows all of the possible container templates
 * `pveam download local ubuntu-16.04-standard_16.04-1_amd64.tar.gz` # Download the Ubuntu 16.04 container template image. You can use another OS if it is relevant to your question.
-* `pct create 101 /var/lib/vz/template/cache/ubuntu-16.04-standard_16.04-1_amd64.tar.gz --storage local-lvm --net0 name=eth0,ip=<private ip>/<netmask>,bridge=vmbr0,gw=<bridge ip address>` By default, the private ip network is 172.20.0.0/16 and the "bridge ip address" is 172.20.0.1 and can be determined by executing `ifconfig vmbr0`
+* `pct create 101 /var/lib/vz/template/cache/ubuntu-16.04-standard_16.04-1_amd64.tar.gz --storage local-lvm --net0 name=eth0,ip=<private ip>/<netmask>,bridge=vmbr0,gw=<bridge ip address> --cores 1 --memory 4096 --swap 0` By default, the private ip network is 172.20.0.0/16 and the "bridge ip address" is 172.20.0.1 which can be determined by executing `ifconfig vmbr0`
 
 ## Testing:
 * Outside of the Proxmox VM, use `ping <public ip>` to make sure it reaches the Proxmox Host VM.
