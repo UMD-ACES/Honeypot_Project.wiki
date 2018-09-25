@@ -2,11 +2,13 @@
 * A public IP address (globally routable)
 * The "UMD Network" Network Switch
 * The Proxmox Host VM
-* A private IP address within the Proxmox Host VM's bridge network
+* A private IP address
+* A high port (1024 - 65535) for the MITM
 
-## How it is connected:
+## How everything is interconnected:
 * The "UMD Network" will provide the public IP address
 * The "Proxmox Host VM" has a network interface connected to the "UMD Network"
+* The private IP address must be within the range of the Proxmox Host VM's bridge network
 
 ## Instructions (on the Proxmox Host VM):
 * `ip addr add <public ip> dev <UMD Network interface>`
@@ -27,8 +29,13 @@
 * `pct start 101`
 * * Starts the container 101
 * `iptables -t nat -A PREROUTING -d <public ip> -j DNAT --to-destination <private ip>`
+* * Rewrites all incoming packets that have the destination IP as the "public ip" to the "private ip"
 * `iptables -t nat -A POSTROUTING -s <private ip> -j SNAT --to-source <public ip>`
-* If you are not using the MITM, then you are done; your honeypot is directly accessible from the Internet
+* * Rewrites all the outgoing packets that have the source IP as the "private ip" to the "public ip"
+* If you are not using the MITM, then you are done at this step; your honeypot is directly accessible from the Internet. If you are using the MITM, then please continue.
+* `iptables -t nat -I PREROUTING 1 -d <public ip> -p tcp --dport 22 -j DNAT --to-destination <bridge ip address>:<high port>
+* * The high port must be the port that the MITM will be listening on
+* 
 
 
 
