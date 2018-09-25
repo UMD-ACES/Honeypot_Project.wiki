@@ -35,10 +35,7 @@
 * If you are not using the MITM, then you are done at this step; your honeypot is directly accessible from the Internet. If you are using the MITM, then please continue.
 * `iptables -t nat -I PREROUTING 1 -d <public ip> -p tcp --dport 22 -j DNAT --to-destination <bridge ip address>:<high port>`
 * * The high port must be the port that the MITM will be listening on
-* 
-
-
-
+* See the [MITM](https://github.com/UMD-ACES/MITM) documentation to execute the MITM
 
 ## Testing:
 * Outside of the Proxmox VM, use `ping <public ip>` to make sure it reaches the Proxmox Host VM.
