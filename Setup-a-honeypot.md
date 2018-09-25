@@ -27,7 +27,7 @@
 * `pct start 101`
 * * Starts the container 101
 * `iptables -t nat -A PREROUTING -d <public ip> -j DNAT --to-destination <private ip>`
-* `iptables -t nat -A POSTROTUING -s <private ip> -j SNAT --to-source <public ip>`
+* `iptables -t nat -A POSTROUTING -s <private ip> -j SNAT --to-source <public ip>`
 * If you are not using the MITM, then you are done; your honeypot is directly accessible from the Internet
 
 
