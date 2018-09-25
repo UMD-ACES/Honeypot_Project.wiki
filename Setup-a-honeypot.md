@@ -8,8 +8,8 @@
 * The "Proxmox Host VM" has a network interface connected to the "UMD Network"
 
 ## Instructions (on the Proxmox Host VM):
-* `ip addr add <public ip> dev <UMD Network interface>` With the default configuration, the UMD Network Interface is **enp4s1**
-* 
+* `ip addr add <public ip> dev <UMD Network interface>` # With the default configuration, the UMD Network Interface is **enp4s1**
+* `pveam update` # Download all the container templates from promox.
 
 ## Testing:
 * Outside of the Proxmox VM, use `ping <public ip>` to make sure it reaches the Proxmox Host VM.
