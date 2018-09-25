@@ -4,10 +4,10 @@ What we will utilize:
 * The Proxmox Host VM
 
 Instructions (on the Proxmox Host VM):
-> ip addr add <public ip> dev <UMD Network interface>
-> 
+`ip addr add <public ip> dev <UMD Network interface>`
+
 
 Testing:
-* Outside of the Proxmox VM, use "ping <public ip>" to make sure it reaches the Proxmox Host VM.
+* Outside of the Proxmox VM, use `ping <public ip>` to make sure it reaches the Proxmox Host VM.
 
 
