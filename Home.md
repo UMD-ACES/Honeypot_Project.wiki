@@ -1,3 +1,3 @@
 Welcome to the Honeypot Architecture wiki!
 
-Please use the Menu Bar to look at the documentation available
+Please use the Nav Bar to look at the available documentation
