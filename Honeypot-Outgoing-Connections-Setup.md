@@ -8,7 +8,7 @@
 * First UMD Public IP assigned in 128.8.37.96/27, run `ifconfig enp4s1 <UMD Public IP> netmask 255.255.255.224`
 * For each other UMD IP assigned in 128.8.37.96/27, run `ifconfig enp4s1:<i> <UMD Public IP> netmask 255.255.255.224`
 * For each UMD IP assigned in 128.8.238.64/26, run `ifconfig enp4s1:<i> <UMD Public IP> netmask 255.255.255.192`
-* Edit /etc/iproute2/rt_tables and add the following two lines (required only the first time) 
+* Edit /etc/iproute2/rt_tables and add the following two lines (required only the first time)  
 10      ct1  
 11      ct2  
 [rt_tables picture](https://github.com/UMD-ACES/Honeypot_Architecture/blob/master/images/rt_tables.png)
