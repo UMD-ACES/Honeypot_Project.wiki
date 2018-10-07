@@ -12,6 +12,7 @@
 
 ## Instructions (on the Proxmox Host VM):
 * `ip addr add <public ip> dev <UMD Network interface>`
+* DRAFT only. Do NOT apply: Follow the instructions [here](https://github.com/UMD-ACES/Honeypot_Architecture/wiki/Honeypot-Outgoing-Connections-Setup) before you get started
 * * By default, the UMD Network Interface is **enp4s1**
 * `pveam update`
 * * Updates the list of container templates from proxmox
