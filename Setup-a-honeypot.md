@@ -20,6 +20,7 @@
   * Downloads the Ubuntu 16.04 container template image. You can use another OS if it is relevant to your question.
 * `pct create 101 /var/lib/vz/template/cache/ubuntu-16.04-standard_16.04-1_amd64.tar.gz --storage local-lvm --net0 name=eth0,ip=<private ip>/<netmask>,bridge=vmbr0,gw=<bridge ip address> --cores 1 --memory 4096 --swap 0` 
   * _The arguments presented are the bare minimum for honeypot use_
+  * If you previously had the honeypots built, it is preferable to destroy them and re-create them to make sure no issues show up.
   * By default, the private network is 172.20.0.0/16. You must use an assignable IP address within this range: this address will be considered the "private ip"
   * By default, the "bridge ip address" is 172.20.0.1 which can be determined by executing `ifconfig vmbr0`
   * By changing the argument for cores, you can allocate more or less CPU units to a container
