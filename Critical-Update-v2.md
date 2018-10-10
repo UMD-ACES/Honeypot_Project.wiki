@@ -17,4 +17,4 @@
   * These instructions must be executed every time you or a team member reboots the Proxmox Host.
 
 ## New Info
-More info on firewall rules is located here
+More info on firewall rules is located [here](https://github.com/UMD-ACES/Honeypot_Architecture/wiki/Firewall)
