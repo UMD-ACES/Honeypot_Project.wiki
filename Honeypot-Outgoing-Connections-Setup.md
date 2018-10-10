@@ -21,3 +21,8 @@
 * Run `ip rule add from <container IP> table ct1` where container IP is the 172.20.0.0/16 address that is associated with the UMD public IP in 128.8.37.96/27
 * Run `ip rule add from <container IP> table ct2` where container IP is the 172.20.0.0/16 address that is associated with the UMD public IP in 128.8.238.64/26
 * Run `ip rule` to see if the above rules were applied.
+* Run `ip rule list table ct1` and `ip rule list table ct2` to see that the rules destined inside the table were applied.
+
+## Debugging
+* Run `ip rule` to see if the rules are applied.
+* Run `ip rule list table ct1` and `ip rule list table ct2` to see that the rules destined inside the table are there.
