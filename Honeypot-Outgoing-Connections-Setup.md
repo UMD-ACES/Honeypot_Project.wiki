@@ -4,7 +4,7 @@
 * Public UMD IP addresses
 * _i_ which starts at 0 and is incremented by 1 every time you use it.
 * Decide which container private IP is associated with which UMD Public IP
-* * Example: Container IP 172.20.0.2 is for UMD IP 128.8.37.126
+  * Example: Container IP 172.20.0.2 is for UMD IP 128.8.37.126
 
 ## On Proxmox Host
 * First UMD Public IP assigned in 128.8.37.96/27, run `ifconfig enp4s1 <UMD Public IP> netmask 255.255.255.224`
