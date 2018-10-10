@@ -13,6 +13,7 @@
   * Add all the conflicting files using `git add <file>`
   * Finally, run `git commit` and save and exit the file
 * Follow the instructions located [here](https://github.com/UMD-ACES/Honeypot_Architecture/wiki/Run-scripts-on-Startup) to setup the firewall rules to run automatically on startup
+  * Firewall script is located in `/root/Honeypot_Architecture/firewall/firewall_rules.sh`
 * Reboot your system using `reboot`
 * Follow the instructions [here](https://github.com/UMD-ACES/Honeypot_Architecture/wiki/Setup-a-honeypot) to setup networking again. **Instructions have changed**
   * These instructions must be executed every time you or a team member reboots the Proxmox Host.
