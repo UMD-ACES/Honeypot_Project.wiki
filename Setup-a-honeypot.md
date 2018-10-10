@@ -24,6 +24,7 @@
 * * By default, the "bridge ip address" is 172.20.0.1 which can be determined by executing `ifconfig vmbr0`
 * * By changing the argument for cores, you can allocate more or less CPU units to a container
 * * By changing the argument for memory, you can allocate more or less RAM to a container
+* * You may want to look into `--hostname`. See more info [here](https://pve.proxmox.com/pve-docs/pct.1.html)
 * * You may **not** change the argument for swap
 * `pct start 101`
 * * Starts the container 101
