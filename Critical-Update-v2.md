@@ -2,6 +2,7 @@
 
 * Run `cd /root/`
 * Run `git clone https://github.com/UMD-ACES/Honeypot_Architecture`
+* Run `cd /root/MITM/`
 * Run `git pull origin master`
   * If you run into an issue that says: "your local changes will be overwritten by merge", then follow the following instructions:
   * Run `git status`
