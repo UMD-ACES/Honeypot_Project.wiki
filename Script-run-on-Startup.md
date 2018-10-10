@@ -3,7 +3,7 @@
 ## What you need
 * Your script named "team_script"
 
-## Commands to run for the first time
+## Commands to run only once
 * `echo -e "#!/bin/sh -e\n\n" > /etc/rc.local`
 * `chmod a+x /etc/rc.local`
 
