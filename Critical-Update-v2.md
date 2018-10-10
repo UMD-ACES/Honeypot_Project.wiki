@@ -13,7 +13,7 @@
   * Finally, run `git commit`
 * Reboot your system using `reboot`
 * Follow the instructions [here](https://github.com/UMD-ACES/Honeypot_Architecture/wiki/Setup-a-honeypot) to setup networking again. **Instructions have changed**
-  * These instructions must be executed every time you or a team member reboots the system.
+  * These instructions must be executed every time you or a team member reboots the Proxmox Host.
 
 ## New Info
 More info on firewall rules is located here
