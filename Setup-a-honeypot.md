@@ -11,9 +11,7 @@
 * The private IP address must be within the range of the Proxmox Host VM's bridge network
 
 ## Instructions (on the Proxmox Host VM):
-* DRAFT only. Do NOT apply: Follow the instructions [here](https://github.com/UMD-ACES/Honeypot_Architecture/wiki/Honeypot-Outgoing-Connections-Setup) before you get started
-* `ip addr add <public ip> dev <UMD Network interface>`
-* * By default, the UMD Network Interface is **enp4s1**
+* Follow the instructions [here](https://github.com/UMD-ACES/Honeypot_Architecture/wiki/Honeypot-Outgoing-Connections-Setup) before you get started
 * `pveam update`
 * * Updates the list of container templates from proxmox
 * `pveam available`
