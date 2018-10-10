@@ -11,6 +11,8 @@
   * If you have an issue that says you have a conflict in one or more files. You will need to resolve the conflicts by editing the files. Make sure all of the MITM code is there by looking into the [MITM repository](https://github.com/UMD-ACES/MITM)
   * Add all the files again using `git add <file>`
   * Finally, run `git commit`
+* Reboot your system using `reboot`
+* Follow the instructions [here](https://github.com/UMD-ACES/Honeypot_Architecture/wiki/Setup-a-honeypot) to setup networking again. **Instructions have changed**
 
 ## New Info
 More info on firewall rules is located here
