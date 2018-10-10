@@ -1,4 +1,4 @@
-# Networking configuration for Honeypots - Do NOT apply (DRAFT only!)
+# Networking configuration for Honeypots
 
 ## What you need
 * Public UMD IP addresses
