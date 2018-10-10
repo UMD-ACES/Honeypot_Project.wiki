@@ -4,8 +4,8 @@
 * Your script named "team_script"
 
 ## Commands to run for the first time
-* echo -e "#!/bin/sh -e\n\n" > /etc/rc.local
-* chmod a+x /etc/rc.local
+* `echo -e "#!/bin/sh -e\n\n" > /etc/rc.local`
+* `chmod a+x /etc/rc.local`
 
 ## Commands to Run
 * `echo -e "<path_to_script><team_script>" >> /etc/rc.local`
