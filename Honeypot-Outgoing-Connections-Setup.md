@@ -4,6 +4,8 @@
 * Public UMD IP addresses
 * _i_ which starts at 0 and is incremented by 1 every time you use it.
 * Decide which container private IP is associated with which UMD Public IP
+  * By default, the private network is 172.20.0.0/16. You must use an assignable IP address within this range: this address will be considered the "private ip"
+  * By default, the "bridge ip address" is 172.20.0.1 which can be determined by executing `ifconfig vmbr0`
   * Example: Container IP 172.20.0.2 is for UMD IP 128.8.37.126
 
 ## On Proxmox Host
