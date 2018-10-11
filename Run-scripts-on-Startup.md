@@ -2,6 +2,7 @@
 
 ## What you need
 * Your script named "team_script"
+  * This can be a custom script or the firewall rule script
 
 ## Commands to run only once
 * `echo -e '#!/bin/sh -e\n\n' > /etc/rc.local`
