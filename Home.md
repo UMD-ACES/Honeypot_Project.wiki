@@ -8,6 +8,7 @@
 
 * Honeypots (Proxmox Containers)
 * Networking
+* Firewall
 * Data Collection
 * Data Organization
 * Recycling
