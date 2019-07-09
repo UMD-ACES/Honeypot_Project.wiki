@@ -10,4 +10,4 @@ Below are recommendations from the teaching staff based on their previous experi
   * Scripts may at a later date stop working for numerous reasons
 
 ## Recommended
-* Compress your files
+* Compress your files to save disk space
