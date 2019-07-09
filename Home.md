@@ -21,4 +21,4 @@
 
 ### 
 
-See in class lectures for more details
+See in class lectures and the available documentation for more details
