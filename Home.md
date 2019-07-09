@@ -8,7 +8,7 @@
 
 * Honeypots (Proxmox Containers)
 * Networking
-* Firewall
+* [Firewall](https://github.com/UMD-ACES/Honeypot_Project/wiki/Firewall)
 * Data Collection
 * Data Organization
 * Recycling
