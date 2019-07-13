@@ -24,6 +24,7 @@
 
 ## Miscellaneous
 
+* [SSH](https://github.com/UMD-ACES/Honeypot_Project/wiki/SSH)
 * [Recommendations](https://github.com/UMD-ACES/Honeypot_Project/wiki/Recommendations)
 
 See in class lectures and the available documentation for more details
