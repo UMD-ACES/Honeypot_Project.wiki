@@ -24,6 +24,7 @@
 
 ## Miscellaneous
 
+* [Networking Tips](https://github.com/UMD-ACES/Honeypot_Project/wiki/Networking-Tips)
 * [SSH](https://github.com/UMD-ACES/Honeypot_Project/wiki/SSH)
 * [Recommendations](https://github.com/UMD-ACES/Honeypot_Project/wiki/Recommendations)
 
