@@ -14,12 +14,12 @@
 ## Machines
 
 * **Proxmox Host VM**
- * Honeypots
- * Scripts (recycling, monitoring, data collection)
+  * Honeypots
+  * Scripts (recycling, monitoring, data collection)
 * **Proxmox Workstation VM**
- * Graphical User Interface
- * Network analysis (Wireshark)
- * Data Analysis
- * Testing (scripts, software, container)
+  * Graphical User Interface
+  * Network analysis (Wireshark)
+  * Data Analysis
+  * Testing (scripts, software, container)
 * **Proxmox Sandbox VM**
- * Analyze malicious files on an isolated container
+  * Analyze malicious files on an isolated container
