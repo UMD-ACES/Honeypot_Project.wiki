@@ -13,7 +13,7 @@
 
 ## Machines
 
-* **Proxmox Host VM**
+* **[Proxmox Host VM](https://github.com/UMD-ACES/Honeypot_Project/wiki/Proxmox-Host-VM)**
   * Honeypots
   * Scripts (recycling, monitoring, data collection)
 * **Proxmox Workstation VM**
