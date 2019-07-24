@@ -4,7 +4,7 @@
 
 ### Research Question
 
-### Honeypot Architecture
+### [Honeypot Architecture](https://github.com/UMD-ACES/Honeypot_Project/wiki/Honeypot-Architecture)
 
 * Honeypots (Proxmox Containers)
 * Networking
