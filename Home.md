@@ -15,7 +15,7 @@
 * Recycling
 
 ### Monitoring
-* Health Logs
+* [Health Logs](https://github.com/UMD-ACES/Honeypot_Project/wiki/Health-Logs)
 * Technical Document
 * Meeting Minutes
 
