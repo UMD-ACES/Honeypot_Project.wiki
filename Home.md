@@ -10,6 +10,7 @@
 * Networking
 * [Firewall](https://github.com/UMD-ACES/Honeypot_Project/wiki/Firewall)
 * Data Collection
+  * [MITM](https://github.com/UMD-ACES/MITM)
 * Data Organization
 * Recycling
 
