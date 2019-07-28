@@ -17,13 +17,13 @@ The environment should be:
 
 ## Container Limitations
 
-The following limitations must be placed on each container:
+The following limitations *must* be placed on each container:
 * SWAP (Virtual memory): 0
 
 The following limitations must be placed on each container; however, you are *free to set your own limits* as long as it does not overwhelm the Proxmox Host:
-* RAM
-* CPU Time
-* CPU Cores
+* RAM: 512MB (Recommended)
+* CPU Time: 0.5 (Recommended)
+* CPU Cores: 1 (Recommended)
 
 ## Container Networking
 
