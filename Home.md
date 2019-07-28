@@ -17,8 +17,8 @@
 
 ### Monitoring
 * [Health Logs](https://github.com/UMD-ACES/Honeypot_Project/wiki/Health-Logs)
-* Technical Document
-* Meeting Minutes
+* [Technical Document](https://github.com/UMD-ACES/Honeypot_Project/wiki/Technical-Document-and-Meeting-Minutes)
+* [Meeting Minutes](https://github.com/UMD-ACES/Honeypot_Project/wiki/Technical-Document-and-Meeting-Minutes)
 
 ### Data Analysis
 
