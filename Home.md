@@ -13,7 +13,7 @@
   * [MITM](https://github.com/UMD-ACES/MITM/wiki)
   * Snoopy Logger
 * Data Organization
-* Recycling
+* [Recycling Script](https://github.com/UMD-ACES/Honeypot_Project/wiki/Recycling-Script)
 
 ### Monitoring
 * [Health Logs](https://github.com/UMD-ACES/Honeypot_Project/wiki/Health-Logs)
