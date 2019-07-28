@@ -10,7 +10,7 @@ Monitor the the Proxmox host and the containers to maintain a stable environment
 
 ## Resources
 
-* Instructions on how to configure a Google sheet to dynamically insert a new line to the sheet from the Proxmox Host is located [here](https://github.com/UMD-ACES/Health_Logs).
+* View [instructions](https://github.com/UMD-ACES/Health_Logs) on how to configure a Google sheet to programmatically allow the insertion of a new line to the sheet
 
 ## Google Sheet Requirements/Format for each row:
 **For column names, please follow the example in the next section**
