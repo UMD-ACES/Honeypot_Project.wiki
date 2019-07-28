@@ -29,5 +29,6 @@
 * [Networking Tips](https://github.com/UMD-ACES/Honeypot_Project/wiki/Networking-Tips)
 * [SSH](https://github.com/UMD-ACES/Honeypot_Project/wiki/SSH)
 * [Recommendations](https://github.com/UMD-ACES/Honeypot_Project/wiki/Recommendations)
+* [Known Issues](https://github.com/UMD-ACES/Honeypot_Project/wiki/Known-Issues)
 
 See in class lectures and the available documentation for additional details
