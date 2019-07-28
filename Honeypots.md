@@ -1,0 +1,40 @@
+# Honeypots
+
+## Objective
+
+Create isolated environments for cyber attackers to interact with while limiting their capabilities to cause unwanted effects
+
+## Expectations
+
+The environment should be:
+* Isolated from the Proxmox Host's filesystem
+* contained as not to overwhelm the Proxmox Host's resources
+* Safeguarded from many kinds of network attacks (DOS)
+  * See firewalls
+  
+## Resources
+
+
+## Container Limitations
+
+The following limitations must be placed on each container:
+* SWAP (Virtual memory): 0
+
+The following limitations must be placed on each container; however, you are *free to set your own limits* as long as it does not overwhelm the Proxmox Host:
+* RAM
+* CPU Time
+* CPU Cores
+
+## Container Networking
+
+The IP address of each container must be within the following range: 172.20.0.0/16
+  - Note that IP address 172.20.0.1 is used by the bridge on the Proxmox Host 
+
+The container's gateway must be the IP address of the bridge on the Proxmox Host as to route all of the containers' traffic not destined to 172.20.0.0/16 via the Proxmox Host
+  
+You may use any DNS server
+  * Cloudflare's privacy oriented DNS servers: 1.1.1.1 and 1.0.0.1
+  * Google's Public DNS servers: 8.8.8.8 (to check)
+  * UMD's DNS servers: 128.8.74.2 and 128.8.76.2 (to check)
+  
+If required, the DNS search domain should be umd.edu
