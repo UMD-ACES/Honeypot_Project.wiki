@@ -6,7 +6,7 @@
 
 ### [Honeypot Architecture](https://github.com/UMD-ACES/Honeypot_Project/wiki/Honeypot-Architecture)
 
-* Honeypots (Proxmox Containers)
+* [Honeypots](https://github.com/UMD-ACES/Honeypot_Project/wiki/Honeypots)
 * Networking
 * [Firewall](https://github.com/UMD-ACES/Honeypot_Project/wiki/Firewall)
 * Data Collection
