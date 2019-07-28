@@ -14,5 +14,5 @@ Maintain a record of all decisions made and all *other* work done, regardless of
 
 ## Expectations
 
-Each group must report any decisions made and/or done done as soon as possible in the Group Project System (URL is provided in class and on ELMS).
+Each group must report any decisions made and/or work done as soon as possible in the Group Project System (URL is provided in class and on ELMS).
 * **Decisions and work done on the project during class must be reported as well**.
