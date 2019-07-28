@@ -12,7 +12,7 @@
 * [Firewall](https://github.com/UMD-ACES/Honeypot_Project/wiki/Firewall)
 * [Data Collection](https://github.com/UMD-ACES/Honeypot_Project/wiki/Data-Collection)
   * [MITM](https://github.com/UMD-ACES/MITM/wiki)
-  * Snoopy Logger
+  * [Snoopy Logger](https://github.com/UMD-ACES/Honeypot_Project/wiki/Snoopy-Logger)
 * Data Organization
 * [Recycling Script](https://github.com/UMD-ACES/Honeypot_Project/wiki/Recycling-Script)
 
