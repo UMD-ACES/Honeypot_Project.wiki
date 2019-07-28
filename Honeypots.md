@@ -14,6 +14,9 @@ The environment should be:
   
 ## Resources
 
+## Container OS Template
+
+To download OS templates, take a look at *Container Management* section in the [Proxmox 5.4 wiki](https://github.com/UMD-ACES/Lab/wiki/Proxmox-5.4). We recommend using Ubuntu 16.04 and at the time of this writing, the latest release of Ubuntu 16.04 is ubuntu-16.04-standard_16.04.5-1_amd64.tar.gz.
 
 ## Container Limitations
 
