@@ -34,7 +34,7 @@ The container's gateway must be the IP address of the bridge on the Proxmox Host
   
 You may use any DNS server
   * Cloudflare's privacy oriented DNS servers: 1.1.1.1 and 1.0.0.1
-  * Google's Public DNS servers: 8.8.8.8 (to check)
-  * UMD's DNS servers: 128.8.74.2 and 128.8.76.2 (to check)
+  * Google's Public DNS servers: 8.8.8.8 and 8.8.4.4
+  * UMD's DNS servers: 128.8.74.3 and 128.8.76.3
   
 If required, the DNS search domain should be umd.edu
