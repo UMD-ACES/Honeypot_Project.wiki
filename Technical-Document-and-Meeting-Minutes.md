@@ -6,11 +6,11 @@ Maintain a record of the decisions made and the work completed throughout the Ho
 
 ## Technical Logs Objective
 
-Maintain a record of the decisions made and the work completed specifically for the creation and maintenance of the Honeypot Architecture (e.g. Proxmox Host, Honeypots).
+Maintain a record of the **work completed** specifically for the creation and maintenance of the Honeypot Architecture (e.g. Proxmox Host, Honeypots, Firewall).
 
 ## Meeting Minutes Objective
 
-All other decisions and work completed, regardless of communication medium (text chat, physical gatherings, Skype), must be recorded in Meeting Minutes.
+Maintain a record of all decisions made and all *other* work completed, regardless of communication medium (text chat, physical gatherings, Skype).
 
 ## Expectations
 
