@@ -6,14 +6,29 @@
 
 ## Installation
 
-Download, install and configure Snoopy Logger:
-1. pct exec *CTID* -- apt-get install -y git build-essential autoconf libtool-bin socat  
-1. pct exec *CTID* -- bash -c "cd /root/ && git clone https://github.com/a2o/snoopy.git"  
-1. pct exec *CTID* -- bash -c "cd /root/snoopy/ && git submodule init && git submodule update && ./bootstrap.sh"  
-1. pct exec *CTID* -- bash -c "cd /root/snoopy/ && ./configure && make && make install && make enable"  
+Download, configure and install Snoopy Logger
+- pct exec *CTID* -- apt-get install -y git build-essential autoconf libtool-bin socat  
+- pct exec *CTID* -- bash -c "cd /root/ && git clone https://github.com/a2o/snoopy.git"  
+- pct exec *CTID* -- bash -c "cd /root/snoopy/ && git submodule init && git submodule update && ./bootstrap.sh" 
+To make changes to the build process of Snoopy Logger, see section 3.3 of the [Snoopy install manual](https://github.com/a2o/snoopy/blob/master/doc/INSTALL.md).
+- pct exec *CTID* -- bash -c "cd /root/snoopy/ && ./configure && make && make install && make enable"  
   
-Restart the container
+Restart the container:
 1. pct stop *CTID*  
 1. pct unmount *CTID* 
 1. pct start *CTID*  
 1. pct mount *CTID*  
+
+## Configuration
+
+To configure Snoopy Logger after installation, check out **/etc/snoopy.ini** inside the container.
+In this configuration file, the following can be modified:
+- Log Message Format
+- Filter Chain
+- Output
+- Error Logging
+- Syslog Ident
+- Syslog Level
+
+The configuration file is very detailed and includes a few examples.
+
