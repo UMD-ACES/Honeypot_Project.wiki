@@ -8,7 +8,7 @@
 
 * [Proxmox Host VM](https://github.com/UMD-ACES/Honeypot_Project/wiki/Proxmox-Host-VM)
 * [Honeypots](https://github.com/UMD-ACES/Honeypot_Project/wiki/Honeypots)
-* Networking
+* Proxmox/Container Networking
 * [Firewall](https://github.com/UMD-ACES/Honeypot_Project/wiki/Firewall)
 * [Data Collection](https://github.com/UMD-ACES/Honeypot_Project/wiki/Data-Collection)
   * [MITM](https://github.com/UMD-ACES/MITM/wiki)
