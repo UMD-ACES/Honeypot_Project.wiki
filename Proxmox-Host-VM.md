@@ -11,6 +11,8 @@
   * enp4s5: Removed auto configuration of this interface as it does not exist.
 * Install _git_
   * `apt-get install git`
+* Install tmux
+  * `apt-get install tmux`
 * Clone _Honeypot_Project_ and _MITM_ repositories
 * [MITM Installation](https://github.com/UMD-ACES/MITM/wiki/Installation)
   * Installation of _curl_, _build-essential_, _sudo_, _php-cli_, _gcc_, _g++_, _make_
