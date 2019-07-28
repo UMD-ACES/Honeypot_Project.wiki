@@ -10,7 +10,7 @@ The environment should be:
 * Isolated from the Proxmox Host's filesystem
 * contained as not to overwhelm the Proxmox Host's resources
 * Safeguarded from many kinds of network attacks (DOS)
-  * See firewalls
+  * See [firewall](https://github.com/UMD-ACES/Honeypot_Project/wiki/Firewall)
   
 ## Resources
 
