@@ -2,15 +2,16 @@
 
 ## Objective
 
-Maintain a record of the decisions made and the work done throughout the Honeypot Project.
+Maintain a record of the decisions made and the work completed throughout the Honeypot Project.
 
 ## Technical Logs Objective
 
-Maintain a record of the decisions made and the work done specifically for the creation and maintenance of the Honeypots. 
+Maintain a record of the decisions made and the work completed specifically for the creation and maintenance of the Honeypots. 
 
 ## Meeting Minutes Objective
 
-All other decisions and work completed, regardless of communication medium (text chat, meeting, Skype), must be recorded in Meeting Minutes.
+All other decisions and work completed, regardless of communication medium (text chat, physical gatherings, Skype), must be recorded in Meeting Minutes.  
+**Decisions and work done on the project during class must be reported as well**.
 
 ## Expectations
 
