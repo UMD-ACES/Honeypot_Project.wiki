@@ -1,4 +1,4 @@
-# Project Responsibilities
+# Group Responsibilities
 
 ## Proxmox Host / Containers
 
