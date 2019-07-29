@@ -7,18 +7,18 @@
 ## Installation
 
 Download, configure and install Snoopy Logger
-- pct exec *CTID* -- apt-get update
-- pct exec *CTID* -- apt-get install -y git build-essential autoconf libtool-bin socat  
-- pct exec *CTID* -- bash -c "cd /root/ && git clone https://github.com/a2o/snoopy.git"  
-- pct exec *CTID* -- bash -c "cd /root/snoopy/ && git submodule init && git submodule update && ./bootstrap.sh"  
+- `pct exec <CTID> -- apt-get update`
+- `pct exec <CTID> -- apt-get install -y git build-essential autoconf libtool-bin socat`  
+- `pct exec <CTID> -- bash -c "cd /root/ && git clone https://github.com/a2o/snoopy.git"`  
+- `pct exec <CTID> -- bash -c "cd /root/snoopy/ && git submodule init && git submodule update && ./bootstrap.sh"`  
 To make changes to the build process of Snoopy Logger, see section 3.3 of the [Snoopy install manual](https://github.com/a2o/snoopy/blob/master/doc/INSTALL.md).
-- pct exec *CTID* -- bash -c "cd /root/snoopy/ && ./configure && make && make install && make enable"  
+- `pct exec <CTID> -- bash -c "cd /root/snoopy/ && ./configure && make && make install && make enable"`  
   
 Restart the container:
-1. pct stop *CTID*  
-1. pct unmount *CTID* 
-1. pct start *CTID*  
-1. pct mount *CTID*  
+1. `pct stop <CTID>`  
+1. `pct unmount <CTID>` 
+1. `pct start <CTID>`  
+1. `pct mount <CTID>`  
 
 ## Configuration
 
