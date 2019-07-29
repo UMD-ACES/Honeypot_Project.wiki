@@ -7,6 +7,7 @@
 ## Installation
 
 Download, configure and install Snoopy Logger
+- pct exec *CTID* -- apt-get update
 - pct exec *CTID* -- apt-get install -y git build-essential autoconf libtool-bin socat  
 - pct exec *CTID* -- bash -c "cd /root/ && git clone https://github.com/a2o/snoopy.git"  
 - pct exec *CTID* -- bash -c "cd /root/snoopy/ && git submodule init && git submodule update && ./bootstrap.sh"  
