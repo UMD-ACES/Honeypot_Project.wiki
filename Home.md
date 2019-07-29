@@ -32,5 +32,6 @@
 * [Recommendations](https://github.com/UMD-ACES/Honeypot_Project/wiki/Recommendations)
 * [Known Issues](https://github.com/UMD-ACES/Honeypot_Project/wiki/Known-Issues)
 * [Responsibilities](https://github.com/UMD-ACES/Honeypot_Project/wiki/Responsibilities)
+* [Updates](https://github.com/UMD-ACES/Honeypot_Project/wiki/Updates)
 
 See in class lectures and the available documentation for additional details
