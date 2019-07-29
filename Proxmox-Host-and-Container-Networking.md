@@ -39,6 +39,7 @@ See the HACS101 Firewall HW
     * PREROUTING: Incoming connections from the Internet to each of the UMD public IP addresses which is then forwarded to the respective container.
       * `iptables --table nat --append PREROUTING --source 0.0.0.0/0 --destination <UMD Public IP> --jump DNAT --to-destination <container IP>`
       * To verify: `iptables --table nat --list --numeric --verbose`
+    * ***Side Note***: At this point, devices on the Internet can successfully initiate a connection to the containers but containers should not be able to successfully initiate a connection to the Internet.
     * POSTROUTING: Outgoing connections from the container masked as its respective UMD public IP address to the Internet
       * `iptables --table nat --append POSTROUTING --source <container IP> --destination 0.0.0.0/0 --jump SNAT --to-source <UMD public IP>`
       * To verify: `iptables --table nat --list --numeric --verbose`
