@@ -18,6 +18,9 @@ See the HACS101 Firewall HW
 ## Details
 
 * Proxmox Host
+  * Public UMD IP addresses
+    * Bind assigned globally routable IP addresses to the Proxmox Host to enable any device on the Internet to communicate directly with your host.
+      * `ip addr add <UMD Public IP>/<netmask> dev <UMD Network interface>`
   * Router
     * Allow traffic to pass through the Proxmox Host to reach its final destination (i.e. the containers)
       * `sysctl -w net.ipv4.ip_forward=1`
