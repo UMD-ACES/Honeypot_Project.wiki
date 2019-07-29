@@ -21,15 +21,20 @@ See the HACS101 Firewall HW
   * Router
     * Allow traffic to pass through the Proxmox Host to reach its final destination (i.e. the containers)
       * `sysctl -w net.ipv4.ip_forward=1`
+      * To verify: `sysctl net.ipv4.ip_forward`
   * Routing Table
     * Setup a routing table for each of the UMD subnets
       * Use /etc/iproute2/rt_tables
     * For each of the routing table, set the default gateway for that UMD subnet
       * `ip route add default via <gateway> table <routing table>`
+      * To verify: `ip route list table <routing table>`
     * For each container, set the routing table that it should use
       * `ip rule add from <container IP> table <routing table>`
+      * To verify: `ip rule`
   * Network Address Translation (NAT)
     * PREROUTING: Incoming connections from the Internet to each of the UMD public IP addresses which is then forwarded to the respective container.
       * `iptables --table nat --append PREROUTING --source 0.0.0.0 --destination <UMD Public IP> --jump DNAT --to-destination <container IP>`
+      * To verify: `iptables --table nat --list --numeric --verbose`
     * POSTROUTING: Outgoing connections from the container masked as its respective UMD public IP address to the Internet
       * `iptables --table nat --append POSTROUTING --source <container IP> --destination 0.0.0.0 --jump SNAT --to-source <UMD public IP>`
+      * To verify: `iptables --table nat --list --numeric --verbose`
