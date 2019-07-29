@@ -8,15 +8,19 @@ Enable the Honeypot to be publicly accessible
 
 See the HACS101 Firewall HW
 
-## Requisites
+## Network Architecture Setup
 
 * Network Traffic originating from the Proxmox Host must be sent to the Shared External Network gateway (172.30.0.1)
 * Network Traffic originating from the containers/honeypots (172.20.0.0/16) must be sent to one of the UMD network gateways.
 * The IP address of each container is associated with a UMD public IP address (assigned arbitrarily)
+* Each UMD subnet is associated with its own routing table on the Proxmox Host (assigned arbitrarily)
 
-## Setup
+## Details
 
 * Proxmox Host
+  * Router
+    * Allow traffic to pass through the Proxmox Host to reach its final destination (i.e. the containers)
+      * `sysctl -w net.ipv4.ip_forward=1`
   * Routing Table
     * Setup a routing table for each of the UMD subnets
       * Use /etc/iproute2/rt_tables
