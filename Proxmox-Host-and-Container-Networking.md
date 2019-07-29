@@ -1,4 +1,4 @@
-# Proxmox Host and Container Networking
+# Proxmox Host/Container Networking
 
 ## Objective
 
