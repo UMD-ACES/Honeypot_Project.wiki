@@ -37,8 +37,8 @@ See the HACS101 Firewall HW
       * To verify: `ip rule`
   * Network Address Translation (NAT)
     * PREROUTING: Incoming connections from the Internet to each of the UMD public IP addresses which is then forwarded to the respective container.
-      * `iptables --table nat --append PREROUTING --source 0.0.0.0 --destination <UMD Public IP> --jump DNAT --to-destination <container IP>`
+      * `iptables --table nat --append PREROUTING --source 0.0.0.0/0 --destination <UMD Public IP> --jump DNAT --to-destination <container IP>`
       * To verify: `iptables --table nat --list --numeric --verbose`
     * POSTROUTING: Outgoing connections from the container masked as its respective UMD public IP address to the Internet
-      * `iptables --table nat --append POSTROUTING --source <container IP> --destination 0.0.0.0 --jump SNAT --to-source <UMD public IP>`
+      * `iptables --table nat --append POSTROUTING --source <container IP> --destination 0.0.0.0/0 --jump SNAT --to-source <UMD public IP>`
       * To verify: `iptables --table nat --list --numeric --verbose`
