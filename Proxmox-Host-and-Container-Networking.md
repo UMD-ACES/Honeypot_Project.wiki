@@ -25,6 +25,7 @@ See the HACS101 Firewall HW
   * Routing Table
     * Setup a routing table for each of the UMD subnets
       * Add `<unique number> <routing table name>` to /etc/iproute2/rt_tables
+      * ***unique number*** must be between 2 and 252 (inclusive)
     * For each of the routing table, set the default gateway for that UMD subnet
       * `ip route add default via <gateway> table <routing table>`
       * To verify: `ip route list table <routing table>`
