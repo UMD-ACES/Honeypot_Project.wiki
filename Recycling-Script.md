@@ -2,7 +2,7 @@
 
 ## Objective
 
-Resetting the honeypot to a clean state
+Resetting the honeypot to a clean state after a compromise
 
 ## Expectations
 
@@ -10,8 +10,7 @@ Destroying and re-creating the honeypot while taking into consideration all of t
 
 ## Resources
 
-* TODO: PCT
-* TODO: 
+* [pct man pages](https://pve.proxmox.com/pve-docs/pct.1.html)
 
 ## Necessary baseline items:
 
