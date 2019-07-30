@@ -14,3 +14,11 @@ Steps to replicate:
 
 Steps to resolve:
 - Unmount and mount the container after system reboot
+
+### /etc/rc.local
+
+**Problem/Issue:** A command returning an error in /etc/rc.local will stop execution of the script and none of the commands after the failed command will execute
+
+**Steps to resolve:** Append `|| true` after each command line when possible. For example:
+* `pct start 101` becomes `pct start 101 || true`
+* `echo hello | wc` becomes `(echo hello | wc) || true`
