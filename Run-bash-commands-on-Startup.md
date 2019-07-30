@@ -1,4 +1,4 @@
-# Run multiple scripts on startup
+# Run bash commands and scripts on startup
 
 ## What you need
 * Your script named "team_script"
@@ -13,4 +13,11 @@
   * Make sure to place a "/" between path_to_script and team_script
 * `chmod a+x <path_to_script><team_script>`
   * Make sure to place a "/" between path_to_script and team_script
+
+## Known Issues
+
+If there are a series of commands and one of the command execution fails, then any commands, if any, below the failed execution will *not* execute. To resolve this issue use `|| true` after the command. For example:
+* `echo hello || true`
+* `pct start 101 || true`
+* `pct mount 101 || true` 
   
