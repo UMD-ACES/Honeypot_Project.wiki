@@ -15,11 +15,10 @@
   * [Snoopy Logger](https://github.com/UMD-ACES/Honeypot_Project/wiki/Snoopy-Logger)
 * Data Organization
 * [Recycling Script](https://github.com/UMD-ACES/Honeypot_Project/wiki/Recycling-Script)
-
-### Monitoring
-* [Health Logs](https://github.com/UMD-ACES/Honeypot_Project/wiki/Health-Logs)
-* [Technical Document](https://github.com/UMD-ACES/Honeypot_Project/wiki/Technical-Document-and-Meeting-Minutes)
-* [Meeting Minutes](https://github.com/UMD-ACES/Honeypot_Project/wiki/Technical-Document-and-Meeting-Minutes)
+* Monitoring
+  * [Health Logs](https://github.com/UMD-ACES/Honeypot_Project/wiki/Health-Logs)
+  * [Technical Document](https://github.com/UMD-ACES/Honeypot_Project/wiki/Technical-Document-and-Meeting-Minutes)
+  * [Meeting Minutes](https://github.com/UMD-ACES/Honeypot_Project/wiki/Technical-Document-and-Meeting-Minutes)
 
 ### Data Analysis
 
