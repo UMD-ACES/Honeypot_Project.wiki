@@ -33,5 +33,6 @@
 * [Responsibilities](https://github.com/UMD-ACES/Honeypot_Project/wiki/Responsibilities)
 * [Updates](https://github.com/UMD-ACES/Honeypot_Project/wiki/Updates)
 * [Backup and Restore / Custom Container Templates](https://github.com/UMD-ACES/Honeypot_Project/wiki/Custom-Container-Templates)
+* [Run bash commands/script on startup](https://github.com/UMD-ACES/Honeypot_Project/wiki/Run-bash-commands-on-Startup)
 
 See in class lectures and the available documentation for additional details
