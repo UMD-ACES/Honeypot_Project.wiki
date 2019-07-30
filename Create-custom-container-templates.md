@@ -1,8 +1,8 @@
-# Backup and Restore Container
+# Backup and Restore Container / Create and use custom container templates
 
 ## Objective
 
-Instead of re-populating the files and programs after the re-creation of a container, it is possible to backup a container and then restore it with a different configuration.
+Instead of re-populating the files and programs after the re-creation of a container, it is possible to backup a container and then restore it even with a different configuration.
 
 ## Backup a container / Create a custom container template
 
