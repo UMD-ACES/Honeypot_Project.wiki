@@ -33,3 +33,6 @@ In this configuration file, the following can be modified:
 
 The configuration file is very detailed and includes a few examples.
 
+## Running Snoopy
+
+Snoopy should automatically be running.
