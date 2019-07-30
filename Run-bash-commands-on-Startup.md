@@ -16,7 +16,7 @@
 
 ## Known Issues
 
-If there are a series of commands and one of the command execution fails, then any commands, if any, below the failed execution will ***not*** execute. To resolve this issue use `|| true` after the command. For example:
+If there are a series of commands and one of the commands returns an error, then any commands, if any, below the failed command will ***not*** execute. To resolve this issue use `|| true` after each command when possible. For example:
 * `echo hello || true`
 * `pct start 101 || true`
 * `pct mount 101 || true` 
