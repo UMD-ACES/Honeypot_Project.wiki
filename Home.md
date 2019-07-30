@@ -32,6 +32,6 @@
 * [Known Issues](https://github.com/UMD-ACES/Honeypot_Project/wiki/Known-Issues)
 * [Responsibilities](https://github.com/UMD-ACES/Honeypot_Project/wiki/Responsibilities)
 * [Updates](https://github.com/UMD-ACES/Honeypot_Project/wiki/Updates)
-* [Backup and Restore / Custom Container Templates](https://github.com/UMD-ACES/Honeypot_Project/wiki/Create-custom-container-templates)
+* [Backup and Restore / Custom Container Templates](https://github.com/UMD-ACES/Honeypot_Project/wiki/Custom-Container-Templates)
 
 See in class lectures and the available documentation for additional details
