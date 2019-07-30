@@ -36,3 +36,8 @@ The configuration file is very detailed and includes a few examples.
 ## Running Snoopy
 
 Snoopy should automatically be running.
+
+## Exfiltrating data collected
+
+Since attackers acting as root on the honeypot can delete log files, it is important to constantly exfiltrate auth.log since this is where Snoopy Logger writes its output.
+* The `tail` command allows one to constantly monitor a file for new content. Be wary of which follow option to choose.
