@@ -12,7 +12,7 @@ Indicates to the service to bind on all network interfaces
 
 Sending an IP packet on the Internet with one of these addresses as either its source or destination will most likely **not** elicit a response as they are not supposed to be globally routable addresses.
 * If the private IP address is part of the source field of the IP packet and not the destination, the IP packet should reach its destination but the destination will most likely **not** be able to reach back to your device.
-* The majority of the other IP addresses are globally routable and thus allow to devices on the Internet to communicate with one another.
+* The majority of the other IP addresses are globally routable and thus allow two devices on the Internet to communicate with one another.
 
 ## SSH fingerprint
 
