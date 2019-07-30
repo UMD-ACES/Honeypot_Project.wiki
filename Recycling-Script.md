@@ -20,4 +20,4 @@ Destroying and re-creating the honeypot while taking into consideration all of t
 * Re-install/start Data Collection
 * Reset the recycling script
 * Continue monitoring the status of the honeypot (Health Logs)
-* Place honey or other type of files and/or software inside the honeypot
+* Place files and/or software (e.g. honey) inside the honeypot
