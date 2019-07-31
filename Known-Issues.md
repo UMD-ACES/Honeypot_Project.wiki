@@ -17,7 +17,7 @@ Steps to resolve:
 
 ### /etc/rc.local
 
-**Problem/Issue:** A command returning an error in /etc/rc.local will stop execution of the script and none of the commands after the failed command will execute
+**Situation:** A command returning an error in /etc/rc.local will stop execution of the script and none of the commands after the failed command will execute. This is normal behavior; however, it may be the case that one may want other commands to be run regardless of the result of another command.
 
 **Steps to resolve:** Append `|| true` after each command line when possible. For example:
 * `pct start 101` becomes `pct start 101 || true`
