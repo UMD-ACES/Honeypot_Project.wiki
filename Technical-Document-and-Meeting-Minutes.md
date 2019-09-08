@@ -10,7 +10,7 @@ Maintain a record of the **work done** specifically for the creation and mainten
 
 ## Meeting Minutes Objective
 
-Maintain a record of all decisions made and all *other* work done, regardless of communication medium (text chat, physical gatherings, Skype).
+Maintain a record of all decisions made and all *other* work done, regardless of communication medium (text chat, physical gatherings including class, Skype).
 
 ## Expectations
 
