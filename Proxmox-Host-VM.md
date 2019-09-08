@@ -14,4 +14,5 @@
 * Clone _Honeypot_Project_ and _MITM_ repositories
 * [MITM Installation](https://github.com/UMD-ACES/MITM/wiki/Installation)
   * Installation of _curl_, _build-essential_, _sudo_, _php-cli_, _gcc_, _g++_, _make_
+* Edit banner: /usr/bin/pvebanner
 
