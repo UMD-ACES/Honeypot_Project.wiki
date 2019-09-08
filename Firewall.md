@@ -16,4 +16,5 @@ Provide students with a mandatory firewall that protects the overall infrastruct
 * Check out debugging firewall rules
 
 ## To run the firewall
-Run `firewall_rules.sh` located in the folder /root/Honeypot_Project/firewall/
+* Run `firewall_rules.sh` located in the folder /root/Honeypot_Project/firewall/
+* 
