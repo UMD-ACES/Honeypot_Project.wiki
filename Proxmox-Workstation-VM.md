@@ -10,4 +10,11 @@
 * Add instructor's SSH public key to the root user (**do not remove**)
   * Public key added to /root/.ssh/authorized_keys
 * Edit banner: /usr/bin/pvebanner
+* Installation of GNOME GUI:
+  * apt-get install gnome chromium lightdm
+* Installation of wireshark
+  * apt-get install wireshark -y
 
+Note:
+
+To login, you must click on "Not listed?", enter "root" as the username and then the password for _root_.
