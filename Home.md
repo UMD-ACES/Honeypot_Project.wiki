@@ -7,6 +7,7 @@
 ### [Honeypot Architecture](https://github.com/UMD-ACES/Honeypot_Project/wiki/Honeypot-Architecture)
 
 * [Proxmox Host VM](https://github.com/UMD-ACES/Honeypot_Project/wiki/Proxmox-Host-VM)
+* [Proxmox Workstation VM](https://github.com/UMD-ACES/Honeypot_Project/wiki/Proxmox-Workstation-VM)
 * [Honeypots](https://github.com/UMD-ACES/Honeypot_Project/wiki/Honeypots)
 * [Proxmox/Container Networking](https://github.com/UMD-ACES/Honeypot_Project/wiki/Proxmox-Host-and-Container-Networking)
 * [Firewall](https://github.com/UMD-ACES/Honeypot_Project/wiki/Firewall)
