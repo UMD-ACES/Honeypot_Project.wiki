@@ -16,8 +16,8 @@
   * Updates the list of container templates from proxmox
 * `pveam available`
   * Shows all of the possible container templates
-* `pveam download local ubuntu-16.04-standard_16.04-1_amd64.tar.gz` 
-  * Downloads the Ubuntu 16.04 container template image. You can use another OS if it is relevant to your question.
+* `pveam download local <template>` 
+  * Downloads the container OS template that you specify
 * `pct create 101 /var/lib/vz/template/cache/<template> --storage local-lvm --net0 name=eth0,ip=<private ip>/<netmask>,bridge=vmbr0,gw=<bridge ip address> --cores 1 --memory 4096 --swap 0` 
   * _The arguments presented are the bare minimum for honeypot use_
   * If you previously had the honeypots built, it is preferable to destroy them and re-create them to make sure no issues show up.
