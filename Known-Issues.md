@@ -2,18 +2,17 @@
 
 ## Proxmox
 
-### Container mounting on boot
+### Container not mounting on boot although `pct list` states that the container is mounted
 
 Steps to replicate:
 - Container is set to start on boot
 - Container is running
 - Container is mounted
 - Proxmox Host is restarted 
-- Proxmox states (`pct list`) that the container is mounted
-- No directories shown in the mounted path
+- Proxmox (`pct list`) states that the container is mounted; however, no directories shown in the mounted path.
 
 Steps to resolve:
-- Unmount and mount the container after system reboot
+- Unmount and mount the container
 
 ### /etc/rc.local
 
