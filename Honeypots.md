@@ -48,11 +48,17 @@ The following limitations must be placed on each container; however, you are *fr
 
 ### Container Networking
 
-The IP address of each container must be within the following range: 172.20.0.0/16
+#### If you're trying to send traffic through the host via a NAT bridge, you should do the following:
+
+The IP address of each container must be within the following private IP range: 172.20.0.0/16
   - Note that IP address 172.20.0.1 is used by the bridge on the Proxmox Host 
 
 The container's gateway must be the IP address of the bridge on the Proxmox Host as to route all of the containers' traffic not destined to 172.20.0.0/16 via the Proxmox Host
+
+#### If you are trying to connect the container to the honeynet, you should use your assigned public IP address. 
   
+
+### DNS
 You may use any DNS server
   * Cloudflare's privacy oriented DNS servers: 1.1.1.1 and 1.0.0.1
   * Google's Public DNS servers: 8.8.8.8 and 8.8.4.4
