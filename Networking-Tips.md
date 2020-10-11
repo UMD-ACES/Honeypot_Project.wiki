@@ -18,5 +18,14 @@ Sending an IP packet on the Internet with one of these addresses as either its s
 
 Identify the SSH server that the SSH client is connecting to
 
+## Debugging Networking Issues
+1. On the host, use `tcpdump` to perform a packet capture. 
+Run:
+```
+tcpdump -w output.pcap
+```
+which will **w**rite the packet capture to the filename specified. 
 
+2. Then you should do some kind of networking action inside the container, such as pinging the UMD DNS resolver `ping 128.8.74.2`
 
+3. Finally, use `ctrl+c` to stop the `tcpdump` capture, then use scp to copy the output file from Proxmox host to your local computer, and open it up using a packet analysis tool like [Wireshark](https://www.wireshark.org)
