@@ -10,7 +10,8 @@ See the HACS101 Firewall HW
 
 ## Network Architecture Guidelines
 
-* Network Traffic originating from the Proxmox Host must be sent to the Shared External Network gateway (172.**30**.0.1)
+* Network Traffic originating from the Proxmox Host must be sent to the Shared External Network gateway (172.**30**.0.1) 
+  * _The Shared External Network is what's providing the Proxmox host with its Internet access_
 * Network Traffic originating from the containers/honeypots (172.**20**.0.0/16) must be sent to one of the UMD network gateways.
   * _Note that the container private network is the 172.**20** prefix, whereas the Shared External Network uses the 172.**30** prefix_
 * The IP address of each container is associated with a UMD public IP address (assigned arbitrarily)
