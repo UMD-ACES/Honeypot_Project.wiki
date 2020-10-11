@@ -55,8 +55,11 @@ The IP address of each container must be within the following private IP range: 
 
 The container's gateway must be the IP address of the bridge on the Proxmox Host as to route all of the containers' traffic not destined to 172.20.0.0/16 via the Proxmox Host
 
+Using NAT is likely required for a MITM setup as you need to additionally route your network traffic. 
+
 #### If you are trying to connect the container to the honeynet, you should use your assigned public IP address. 
-  
+ 
+Direct to public address should only be used if you do not expect to have additional routing configuration, just a simple container directly on the internet.
 
 ### DNS
 You may use any DNS server
