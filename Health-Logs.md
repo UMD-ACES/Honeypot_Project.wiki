@@ -27,16 +27,16 @@ Proxmox Host Information:
 * Host: Network Traffic since last boot
   * Incoming Network Traffic on the UMD Network interface in KB (RX bytes)
   * Outgoing Network Traffic on the UMD Network interface in KB (TX bytes)
-  * Report the network traffic in KB (take the number in bytes and divide it by 1024). If the number is less than 1, simply record it as 0.
+  * _Note: Report the network traffic in KB (take the number in bytes and divide it by 1024). If the number is less than 1, simply record it as 0._
 
 For each container on the same row:
-* RAM available in MB
-* Disk space available in MB
-* System Load for the past 15 minutes
-*  Network Traffic since container startup
-  * Incoming Network Traffic on the eth0 network interface in KB (RX bytes)
-  * Outgoing Network Traffic on the eth0 network interface in KB (TX bytes)
-  * Report the network traffic in KB (take the number in bytes and divide it by 1024). If the number is less than 1, simply record it as 0.
+  * RAM available in MB
+  * Disk space available in MB
+  * System Load for the past 15 minutes
+  * Network Traffic since container startup
+    * Incoming Network Traffic on the eth0 network interface in KB (RX bytes)
+    * Outgoing Network Traffic on the eth0 network interface in KB (TX bytes)
+  * _Note: Report the network traffic in KB (take the number in bytes and divide it by 1024). If the number is less than 1, simply record it as 0._
 
 
 ## Example (Numbers are completely arbitrary):
