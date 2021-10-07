@@ -12,8 +12,7 @@ See the HACS101 Firewall HW
 
 * Network Traffic originating from the Host must be sent to the Shared External Network gateway (172.**30**.0.1) 
   * _The Shared External Network is what's providing the Host with its Internet access_
-* Network Traffic originating from the containers/honeypots (172.**20**.0.0/16) must be sent to one of the UMD network gateways.
-  * _Note that the container private network is the 172.**20** prefix, whereas the Shared External Network uses the 172.**30** prefix_
+* Network Traffic originating from the containers/honeypots must be sent to one of the UMD network gateways.
 * The IP address of each container is associated with a UMD public IP address (assigned arbitrarily)
 * Each UMD subnet is associated with its own routing table on the Host (assigned arbitrarily)
 
@@ -22,7 +21,9 @@ See the HACS101 Firewall HW
 * Host
   * Public UMD IP addresses
     * Bind assigned globally routable IP addresses to the Host to enable any device on the Internet to communicate directly with your host.
-      * `ip addr add <UMD Public IP>/<netmask> dev <UMD Network interface>`
+      * `ip addr add <UMD Public IP>/<netmask> brd + dev <UMD Network interface>`
+    * Ensure the interface is "up" - the interface should say `state UP` when you run `ip addr show <UMD Network interface>`
+      * `ip link set dev <UMD Network interface> up`
   * Router
     * Allow traffic to pass through the Host to reach its final destination (i.e. the containers)
       * `sysctl -w net.ipv4.ip_forward=1`
@@ -45,3 +46,6 @@ See the HACS101 Firewall HW
     * POSTROUTING: Outgoing connections from the container masked as its respective UMD public IP address to the Internet
       * `iptables --table nat --append POSTROUTING --source <container IP> --destination 0.0.0.0/0 --jump SNAT --to-source <UMD public IP>`
       * To verify: `iptables --table nat --list --numeric --verbose`
+
+## Important Note
+Make sure your scripts configure these things on start-up since most of these are temporary configurations. 
