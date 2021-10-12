@@ -16,6 +16,24 @@ See the HACS101 Firewall HW
 * The IP address of each container is associated with a UMD public IP address (assigned arbitrarily)
 * Each UMD subnet is associated with its own routing table on the Host (assigned arbitrarily)
 
+## Network Interfaces
+The network interfaces are mounted in the order in which they appear in the hypervisor environment (ACES Lab), meaning that for example, `enp4s1` interface corresponds with the first network interface mounted on the hypervisor and `enp4s2` corresponds to the second.
+
+Network interfaces other than the first one are disabled by default (i.e. `state DOWN` when you run `ip addr`), to enable certain interfaces, you can run `ip link set dev [interface name] up` to set the state to `UP`. If you want DHCP to be persistently enabled to receive an IP address from the network, edit the `/etc/netplan/*.yml` file (where `*.yml` is the name of the lowest numbered configuration file in that directory). Add any new interfaces that should have DHCP enabled, example below:
+```
+network:
+  renderer: networkd
+  version: 2
+  ethernets:
+    enp4s1:
+      dhcp4: true
+      dhcp-identifier: mac    ### do not change this for enp4s1
+    enp4s3:
+      dhcp4: true
+```
+
+Once the netplan configuration file has been saved, run `netplan apply` to apply it and you can check by running `ip addr show [interface name]` to see if IP addresses were automatically assigned via DHCP.
+
 ## Details
 
 * Host
