@@ -12,7 +12,12 @@ Provide students with a mandatory firewall that protects the overall infrastruct
 
 ## Requirements
 
-Your system must have the `br_netfilter` module in order to enable packet filtering between bridge interfaces
+Your system must have the `br_netfilter` module in order to enable packet filtering between bridge interfaces, if it's not enabled, you may see the following message when running the baseline firewall script:
+```
+sysctl: cannot stat /proc/sys/net/bridge/bridge-nf-call-iptables: No such file or directory
+```
+
+To enable the kernel module, run:
 ```
 modprobe br_netfilter
 ```
